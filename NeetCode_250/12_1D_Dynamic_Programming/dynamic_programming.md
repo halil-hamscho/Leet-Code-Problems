@@ -145,5 +145,29 @@ def dfs(i):
 Advanced Algorithms
 - Palindromes (expand around center approach)
 
+Intuition:
+- The number of decisions at each state does not have to be fixed
+However, having multiple decisions is not necessarily what makes a problem a knapsack problem
 
+Climbing Stairs -> Take 1 or 2 Steps
+House Robber -> Rob or skip a house
+Decode Ways -> Decode one or two characters
+Word Break -> Try every possible next word
+Coin Change -> Try every available coin
+
+
+Knapsack
+
+    - collection of items
+    - each item consumes some limited resource
+    - you must select items to achieve an objective while respecting a constraint
+
+    2 Variations
+        0/1 Knapsack
+            - select each item at most once
+
+        Unbounded
+            - select an unlimited # of times
+
+Time Complexity = # of unique states x Work Per State
 
