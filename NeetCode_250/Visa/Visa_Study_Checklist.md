@@ -13,10 +13,10 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 
 ## Day 2: Windows, Character Counts, and Pointers
 
-* [ ] [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Sliding window and repeated characters
-* [ ] [Shortest Prefix Containing Target Characters](#practice-task-shortest-prefix-containing-target-characters) — Character counts, occurrence positions, and repeated queries
-* [ ] [75. Sort Colors](https://leetcode.com/problems/sort-colors/) — Array partitioning and pointer boundaries
-* [ ] **SQL:** [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) — LEFT JOIN and preserving unmatched records
+* [x] [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Sliding window and repeated characters
+* [x] [Shortest Prefix Containing Target Characters](#practice-task-shortest-prefix-containing-target-characters) — Character counts, occurrence positions, and repeated queries
+* [x] [75. Sort Colors](https://leetcode.com/problems/sort-colors/) — Array partitioning and pointer boundaries
+* [x] **SQL:** [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) — LEFT JOIN and preserving unmatched records
 
 ## Day 3: Prefix Sums and Simple DP
 
