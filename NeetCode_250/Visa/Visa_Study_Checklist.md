@@ -21,7 +21,7 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 ## Day 3: Prefix Sums and Simple DP
 
 * [x] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) — Prefix sums and a frequency map
-* [ ] [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) — Prefix remainders and matching states
+* [x] [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) — Prefix remainders and matching states
 * [ ] [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Kadane's algorithm and extending versus starting again
 * [ ] **SQL:** [182. Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) — GROUP BY, COUNT, and HAVING
 
