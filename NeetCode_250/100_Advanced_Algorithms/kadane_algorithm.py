@@ -45,3 +45,22 @@ def kadaneV2(nums):
         currSum += num
         maxSum = max(maxSum, currSum)
     return maxSum
+
+# Return the actual subarray
+def slidingWindow(nums):
+    maxSum = nums[0]
+    currSum = 0
+    maxL, maxR = 0, 0
+    L = 0
+
+    for R in range(nums):
+        if currSum < 0:
+            currSum = 0
+            L = R
+
+        currSum += nums[R]
+        if currSum > maxSum:
+            maxSum = currSum
+            maxL, maxR = L, R
+
+    return [maxL, maxR]
