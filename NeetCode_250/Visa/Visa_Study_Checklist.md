@@ -23,14 +23,14 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 * [x] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) — Prefix sums and a frequency map
 * [x] [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) — Prefix remainders and matching states
 * [x] [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Kadane's algorithm and extending versus starting again
-* [ ] **SQL:** [182. Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) — GROUP BY, COUNT, and HAVING
+* [x] **SQL:** [182. Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) — GROUP BY, COUNT, and HAVING
 
 ## Day 4: Stacks, Greedy Reasoning, and Simulation
 
-* [ ] [71. Simplify Path](https://leetcode.com/problems/simplify-path/) — Stack and string parsing
+* [x] [71. Simplify Path](https://leetcode.com/problems/simplify-path/) — Stack and string parsing
 * [ ] [1963. Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/) — Bracket imbalance and allowed swap operations
 * [ ] [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) — Matrix simulation and boundary management
-* [ ] **pandas:** [2883. Drop Missing Data](https://leetcode.com/problems/drop-missing-data/) — Missing values and removing rows based on a specific column
+* [x] **pandas:** [2883. Drop Missing Data](https://leetcode.com/problems/drop-missing-data/) — Missing values and removing rows based on a specific column
 
 ## Day 5: Sorting, Intervals, and Binary Search
 
