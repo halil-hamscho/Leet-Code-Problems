@@ -28,8 +28,8 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 ## Day 4: Stacks, Greedy Reasoning, and Simulation
 
 * [x] [71. Simplify Path](https://leetcode.com/problems/simplify-path/) — Stack and string parsing
-* [ ] [1963. Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/) — Bracket imbalance and allowed swap operations
-* [ ] [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) — Matrix simulation and boundary management
+* [x] [1963. Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/) — Bracket imbalance and allowed swap operations
+* [x] [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) — Matrix simulation and boundary management
 * [x] **pandas:** [2883. Drop Missing Data](https://leetcode.com/problems/drop-missing-data/) — Missing values and removing rows based on a specific column
 
 ## Day 5: Sorting, Intervals, and Binary Search

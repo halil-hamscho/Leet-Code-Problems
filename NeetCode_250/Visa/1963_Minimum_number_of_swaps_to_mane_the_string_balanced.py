@@ -26,6 +26,10 @@ Time: O(n)
 Space: O(1)
 
 Pattern: Greedy Pattern using a running balance
+Also Stack Approach with Space O(n)
+Focus on brackets that do not have a match
+
+
 """
 import math
 class Solution:
