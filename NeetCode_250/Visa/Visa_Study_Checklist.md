@@ -34,14 +34,14 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 
 ## Day 5: Sorting, Intervals, and Binary Search
 
-* [ ] [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) — Sorting and interval overlap
-* [ ] [15. 3Sum](https://leetcode.com/problems/3sum/) — Sorting, two pointers, and duplicate suppression
-* [ ] [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) — Binary search on the answer and feasibility checks
-* [ ] **pandas:** [586. Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) — Grouping, counting, and selecting the largest result
+* [x] [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) — Sorting and interval overlap
+* [x] [15. 3Sum](https://leetcode.com/problems/3sum/) — Sorting, two pointers, and duplicate suppression
+* [x] [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) — Binary search on the answer and feasibility checks
+* [x] **pandas:** [586. Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) — Grouping, counting, and selecting the largest result
 
 ## Day 6: Traversal, Time Boundaries, and Arithmetic
 
-* [ ] [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) — BFS or DFS and visited state
+* [x] [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) — BFS or DFS and visited state
 * [ ] [539. Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) — Time parsing, sorting, and midnight wraparound
 * [ ] [Minimum Terms Using Even Powers of Two](#practice-task-minimum-terms-using-even-powers-of-two) — Arithmetic, modulo, and number representation
 * [ ] **SQL:** [184. Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) — Maximum within each group, joins or window functions, and ties

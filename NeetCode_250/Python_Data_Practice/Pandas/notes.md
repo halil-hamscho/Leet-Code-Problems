@@ -54,3 +54,6 @@
     - only certain columns subset=[]
     - last occurence instead keep="last"
 
+- groups = orders.groupby(column_name)
+    groupby() -> returns a GroupBy Object, still need to request calculation
+

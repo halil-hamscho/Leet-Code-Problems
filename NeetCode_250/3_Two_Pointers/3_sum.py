@@ -1,3 +1,18 @@
+"""
+Takeaways
+
+2 Sum
+- Hashing Time O(n) Space O(n)
+- Sort + 2 Pointers: Time: O(n log n) Space: O(1)
+
+3 Sum
+- Fix a num
+- 2 Sum with Sorting
+Time: O(n log n + n^2) = Upper Bound O(n^2)
+
+"""
+
+
 class Solution:
     def threeSum(self, nums: list[int]) -> list[list[int]]:
 
