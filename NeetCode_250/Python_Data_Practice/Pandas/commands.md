@@ -39,3 +39,7 @@ pd.to_numeric()
         average_salary=("salary", "mean"),
         highest_salary=("salary", "max),
     )
+
+.merge() -> is the equivalent of a SQL join
+
+.transform() -> calculates something for each group, then returns a value for every original row

@@ -42,9 +42,9 @@ Check and uncheck the boxes in a Markdown editor that supports interactive task 
 ## Day 6: Traversal, Time Boundaries, and Arithmetic
 
 * [x] [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) — BFS or DFS and visited state
-* [ ] [539. Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) — Time parsing, sorting, and midnight wraparound
+* [x] [539. Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) — Time parsing, sorting, and midnight wraparound
 * [ ] [Minimum Terms Using Even Powers of Two](#practice-task-minimum-terms-using-even-powers-of-two) — Arithmetic, modulo, and number representation
-* [ ] **SQL:** [184. Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) — Maximum within each group, joins or window functions, and ties
+* [x] **SQL:** [184. Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) — Maximum within each group, joins or window functions, and ties
 
 ## Practice Task: Shortest Prefix Containing Target Characters
 

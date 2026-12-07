@@ -74,10 +74,11 @@ class Solution:
 
             dp[i] = result + 1
 
-        return dp[amount]
+        min_counts = dp[amount]
+        return min_counts if min_counts != float("inf") else -1
 
 if __name__ == "__main__":
-    coins = [2]
-    amount = 3
+    coins = [1, 5]
+    amount = 10
     sol = Solution()
     result = sol.coinChangeBottomUp(coins, amount)
