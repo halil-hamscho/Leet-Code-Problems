@@ -1,3 +1,8 @@
 .DS_Store
 *.zip
 
+
+# Project Python environments
+.venv/
+
+/NeetCode_250/Django/ai-assisted-oa-practice/
