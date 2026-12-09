@@ -11,8 +11,8 @@
 
 ## Monday, December 7
 
-- [ ] Complete both coding questions in the **Demo Test** from the invitation. Practice running tests and locating files in the repository editor.
-- [ ] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) — Prefix sums and a frequency map. Start in [your local practice file](560_Subarray_Sum_Equals_K.py).
+- [x] Complete both coding questions in the **Demo Test** from the invitation. Practice running tests and locating files in the repository editor.
+- [x] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) — Prefix sums and a frequency map. Start in [your local practice file](560_Subarray_Sum_Equals_K.py).
 - [ ] [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Variable-size sliding window.
 - [ ] [1011. Capacity to Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) — Binary search on the answer with a greedy feasibility check.
 
