@@ -75,7 +75,7 @@ class Solution:
 
         Binary Search: finds the interval where you stop counting
 
-        Prefix Sum: gives you the combined coins from all earlier intervals
+        Prefix Sum: gives you the combined co`ins from all earlier intervals
 
         bisect_right(starts, target) - 1 moves back one array index
             - if an interval starts exactly at target, that interval is included in the lookup

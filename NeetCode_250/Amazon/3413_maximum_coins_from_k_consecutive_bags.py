@@ -16,8 +16,4 @@ class Solution:
     def maximumCoins(self, coins: List[List[int]], k: int) -> int:
 
         coins.sort()
-
-        max_amount = float("-inf")
-        for l, r, c in coins:
-            size = r - l
-            if size 
+        
