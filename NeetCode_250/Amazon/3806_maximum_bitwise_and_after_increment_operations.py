@@ -83,6 +83,59 @@ class Solution:
                 cur += target
 
         return cur
+    
+    def maximumAND(self, nums: List[int], k: int, m: int) -> int:
+        """
+        Optimized Version
+
+        suffix_mask answers "Which part of x are we replacing?"
+
+        The subtraction answers "How much does that replacement cost?
+
+        x = 19 (10011)
+        target = 12 (01100)
+        the highest required bit that x is missing is bit 3, the 8 bit
+        so the suffix covers bit 3 and everything to the right
+
+        x           1 | 0011
+        target      0 | 1100
+        suffix_mask 0 | 1111
+
+        ANDing with the mask extracts the right size. It keeps each bit where the mask has a 1 and clears the rest
+
+        x & suffix_mask = 00011 = 3
+        target & suffix_mask = 01100 = 12
+
+        original = 16 + 3 = 19
+        upgraded = 16 + 12 = 28
+        cost = 12 - 3 = 9
+        """
+
+        cur = 0
+        for b in range(30, -1, -1):
+            target = cur | (1 << b)
+            costs = []
+
+            for x in nums:
+
+                missing = target & ~x
+
+                if missing == 0:
+                    costs.append(0)
+                    continue
+
+                suffix_mask = (1 << missing.bit_length()) - 1
+
+                costs.append((target & suffix_mask) - (x & suffix_mask))
+
+            costs.sort()
+            if sum(costs[:m]) <= k:
+                cur = target
+
+        return cur 
+            
+
+    
             
 
 
