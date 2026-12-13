@@ -1,4 +1,17 @@
-from bisect import bisect_right
+"""
+Control Flow is very important here
+
+merging means updating new_start and new_end
+
+Appending means putting a finished interval into the result
+
+if curr_end < new_start: append the current interval as is. it lies entirely to the left
+
+if new_end < curr_start: the pending interval is finished, append the pending interval first, then the current interval
+
+otherwise the intervals overlap and expand the pending interval
+
+"""
 class Solution:
     def insert(self, intervals: list[list[int]], newInterval: list[int]) -> list[list[int]]:
 
