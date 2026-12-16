@@ -20,6 +20,16 @@ Invariant: one heap entry per allocated room
 - reuse a room: pop its old end, push the new end time
 - allocate a room: push the new end time
 
+Invariant Cont: the min-heap holds one end time per allocated room
+    If the earliest end is after the next start, every room is busy. Otherwise
+    pop that end and push the new end to reuse the room. 
+
+min_heap[0] reads the smallest end time without removing it
+The < handles comparison endpoints correctly
+
+Recognition Clue: when one room's end time can't tell you whether any room is free, 
+track AVAILABILITY PER ROOM and check the earliest one
+
 """
 
 import heapq
