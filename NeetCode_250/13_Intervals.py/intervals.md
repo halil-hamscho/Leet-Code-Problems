@@ -23,3 +23,22 @@ def merged(intervals):
             merged[-1][1] = max(merged[-1][1], end)
 
     return merged
+
+Sweep Line 
+
+processes positions from left to right and updates what matters as it moves
+
+    1851. Minimum Interval to Include Each Query
+        - process queries from smallest to largest
+        - add intervals when their start is at or before the current
+    
+    Sweep helps you reuse work
+
+    Similar to sliding window where
+        - 2 pointers mark a contiguous slice of an array moving left pointer removes the oldest item
+        in the window
+
+In sweep line, one query position moves to the right
+    Intervals enter when you reach their start and expire according to their own end
+
+    Sliding window loses items from one edge. In this problem, intervals can expire in a different order than they enter
