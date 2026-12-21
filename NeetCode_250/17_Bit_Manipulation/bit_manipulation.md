@@ -47,3 +47,16 @@ x and y differ. That's the hamming distance
 
 ASK
 "Bit i is 1 exactly when___?"
+
+Binary String to Integer
+
+    int(number, base)
+
+        - base 2 (0, 1)
+        - base 10 (0 to 9)
+        - base 16 (hexidecimal)
+
+Integer to Binary String
+
+    f string
+    f"{num:b}"
