@@ -171,3 +171,27 @@ Knapsack
 
 Time Complexity = # of unique states x Work Per State
 
+Traditional DP vs. Adversarial DP (Game Theory DP)
+
+Ex. Coin Change
+Every decision is made by the same person with the same objective
+    - dp[i] represents the minimum coins needed to reach amount i 
+
+Stone Game III
+Every decision transfers control to another person with a competing objective
+    - dp[i] represents the maximum score advantage of whoever plays next at index i
+    - you make a decision and your opponent inherits the remaining subproblem
+    - their advantage becomes your disadvantage
+
+The DP array is player independent
+
+We simply change perspective every time we transition to another state
+
+Recurrence
+i + dp[i - coin] 
+combine current result with remaining optimal solution through addition
+
+Since the remaining optimal solution represents our opponent's advantage
+
+
+
