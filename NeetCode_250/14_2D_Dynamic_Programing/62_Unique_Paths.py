@@ -62,3 +62,7 @@ class Solution:
                     dfs(row, col + 1))
 
         return dfs(0, 0)
+
+    def uniquePaths(self, m: int, n: int) -> int:
+    # Tabulation
+        dp = [[0] * (n + 1) for _ in range(m + 1)]
