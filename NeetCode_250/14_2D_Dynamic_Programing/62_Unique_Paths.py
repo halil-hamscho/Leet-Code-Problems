@@ -63,6 +63,56 @@ class Solution:
 
         return dfs(0, 0)
 
-    def uniquePaths(self, m: int, n: int) -> int:
+    def uniquePaths2(self, m: int, n: int) -> int:
     # Tabulation
         dp = [[0] * (n + 1) for _ in range(m + 1)]
+        dp[m - 1][n - 1] = 1
+
+        for row in range(m - 1, -1, -1):
+            for col in range(n - 1, -1, -1):
+                if row == m - 1 and col == n - 1:
+                    continue
+
+                dp[row][col] = dp[row + 1][col] + dp[row][col + 1]
+
+        return dp[0][0]
+
+
+    def uniquePaths2(self, m: int, n: int) -> int:
+    # Tabulation (Optimized Space)
+        """
+        every bottom is then turned to current so O(mn) turns to O(2n) -> O(n)
+        """
+        
+        bottom = [0] * (n + 1)
+        current = [0] * (n + 1)
+        current[n] = 1
+
+        for _ in range(m - 1, -1, -1):
+            for col in range(n - 1, -1, -1):
+                current[col] = bottom[col] + current[col + 1]
+
+            bottom = current
+            current = [0] * (n + 1)
+
+        return current[0]
+
+    """
+    there is another optimization
+
+    the bottom most row is all 1's because there is only one way to 
+    reach the destination
+    Space: O(n)
+    """
+    def uniquePaths3(self, m: int, n: int) -> int:
+        dp = [1] * n
+
+        for _ in range(m - 2, -1, -1):
+            for col in range(n - 2, -1, -1):
+                dp[col] += dp[col + 1]
+
+        return dp[0]
+
+if __name__ == "__main__":
+    result = Solution().uniquePaths3(3, 7)
+
